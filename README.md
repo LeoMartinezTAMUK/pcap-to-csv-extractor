@@ -114,7 +114,7 @@ Each packet is converted into a single row in the output CSV file with the follo
 
 
 
-\## Implementation Details:
+## Implementation Details:
 
 
 
@@ -156,7 +156,7 @@ The output is a CSV file (`output.csv`) containing structured packet-level data.
 
 
 
-\## Running the Program:
+## Running the Program:
 
 
 
@@ -233,6 +233,7 @@ Here is a brief explanation of the repository contents:
 
 
 For more projects related to cybersecurity, network analysis, and machine learning, please visit my [GitHub Page](https://github.com/LeoMartinezTAMUK).
+
 
 
 
