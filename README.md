@@ -1,16 +1,16 @@
-\# PCAP to CSV Feature Extractor using PyShark
+# PCAP to CSV Feature Extractor using PyShark
 
 
 
-\*\*Author:\*\* Leo Martinez III – \[LinkedIn](https://www.linkedin.com/in/leo-martinez-iii/)
+**Author:** Leo Martinez III – [LinkedIn](https://www.linkedin.com/in/leo-martinez-iii/)
 
 
 
-\*\*Contact:\*\* \[leo.martinez@students.tamuk.edu](mailto:leo.martinez@students.tamuk.edu)
+**Contact:** [leo.martinez@students.tamuk.edu](mailto:leo.martinez@students.tamuk.edu)
 
 
 
-\*\*Created:\*\* Fall 2024
+**Created:** Fall 2025
 
 
 
@@ -30,7 +30,7 @@ git clone https://github.com/LeoMartinezTAMUK/pcap-to-csv-extractor.git
 
 
 
-This project implements a Python-based PCAP feature extraction tool using \*\*PyShark\*\*. The program processes a packet capture (PCAP) file and converts packet-level network data into a structured CSV format suitable for traffic analysis, cybersecurity research, and machine learning workflows.
+This project implements a Python-based PCAP feature extraction tool using **PyShark**. The program processes a packet capture (PCAP) file and converts packet-level network data into a structured CSV format suitable for traffic analysis, cybersecurity research, and machine learning workflows.
 
 
 
@@ -42,15 +42,15 @@ The extractor safely handles multiple protocols and gracefully manages packets t
 
 
 
-\## Key Features:
+## Key Features:
 
 
 
-\- \*\*Language\*\*: Python 3
+- **Language**: Python 3
 
-\- \*\*IDE\*\*: Spyder (or any Python-compatible IDE)
+- **IDE**: Spyder (or any Python-compatible IDE)
 
-\- \*\*Libraries Used\*\*:
+- **Libraries Used**:
 
 &nbsp; - `pyshark`
 
@@ -62,7 +62,7 @@ The extractor safely handles multiple protocols and gracefully manages packets t
 
 
 
-\## PCAP File:
+## PCAP File:
 
 
 
@@ -74,7 +74,7 @@ The input for this project is a `.pcap` file containing captured network traffic
 
 
 
-\## Extracted Features:
+## Extracted Features:
 
 
 
@@ -82,31 +82,31 @@ Each packet is converted into a single row in the output CSV file with the follo
 
 
 
-\- Packet Number
+- Packet Number
 
-\- Timestamp
+- Timestamp
 
-\- Source IP Address
+- Source IP Address
 
-\- Destination IP Address
+- Destination IP Address
 
-\- Highest Protocol Layer
+- Highest Protocol Layer
 
-\- Packet Length
+- Packet Length
 
-\- Packet Info (if available)
+- Packet Info (if available)
 
-\- Source Port
+- Source Port
 
-\- Destination Port
+- Destination Port
 
-\- TCP Flags
+- TCP Flags
 
-\- Time-To-Live (TTL)
+- Time-To-Live (TTL)
 
-\- TCP Sequence Number
+- TCP Sequence Number
 
-\- TCP Acknowledgment Number
+- TCP Acknowledgment Number
 
 
 
@@ -118,15 +118,15 @@ Each packet is converted into a single row in the output CSV file with the follo
 
 
 
-\- \*\*PCAP Parsing\*\*: The `pyshark.FileCapture()` method is used to iterate through packets lazily, allowing large PCAP files to be processed efficiently.
+- **PCAP Parsing**: The `pyshark.FileCapture()` method is used to iterate through packets lazily, allowing large PCAP files to be processed efficiently.
 
-\- \*\*Defensive Field Extraction\*\*: Protocol fields are accessed only after verifying their existence to prevent runtime errors when encountering malformed or unsupported packets.
+- **Defensive Field Extraction**: Protocol fields are accessed only after verifying their existence to prevent runtime errors when encountering malformed or unsupported packets.
 
-\- \*\*Transport-Layer Handling\*\*: Source and destination ports are dynamically extracted for both TCP and UDP packets using PyShark’s `transport\_layer` attribute.
+- **Transport-Layer Handling**: Source and destination ports are dynamically extracted for both TCP and UDP packets using PyShark’s `transport\_layer` attribute.
 
-\- \*\*TCP-Specific Features\*\*: TCP flags, sequence numbers, and acknowledgment numbers are extracted when applicable.
+- **TCP-Specific Features**: TCP flags, sequence numbers, and acknowledgment numbers are extracted when applicable.
 
-\- \*\*Error Handling\*\*: Packet-level exceptions are caught and logged, allowing processing to continue uninterrupted.
+- **Error Handling**: Packet-level exceptions are caught and logged, allowing processing to continue uninterrupted.
 
 
 
@@ -134,7 +134,7 @@ Each packet is converted into a single row in the output CSV file with the follo
 
 
 
-\## Output:
+## Output:
 
 
 
@@ -142,13 +142,13 @@ The output is a CSV file (`output.csv`) containing structured packet-level data.
 
 
 
-\- Network traffic analysis
+- Network traffic analysis
 
-\- Intrusion detection research
+- Intrusion detection research
 
-\- Dataset creation for machine learning models
+- Dataset creation for machine learning models
 
-\- Statistical or behavioral analysis using tools such as Pandas or Excel
+- Statistical or behavioral analysis using tools such as Pandas or Excel
 
 
 
@@ -160,9 +160,9 @@ The output is a CSV file (`output.csv`) containing structured packet-level data.
 
 
 
-1\. Ensure \*\*Wireshark / tshark\*\* is installed and accessible from your system path.
+1. Ensure **Wireshark / tshark** is installed and accessible from your system path.
 
-2\. Install the required Python library:
+2. Install the required Python library:
 
 ```bash
 
@@ -170,9 +170,9 @@ pip install pyshark
 
 ```
 
-3\. Place your PCAP file in the project directory.
+3. Place your PCAP file in the project directory.
 
-4\. Update the input filename in the script:
+4. Update the input filename in the script:
 
 ```bash
 
@@ -180,7 +180,7 @@ cap = pyshark.FileCapture('example.pcap')
 
 ```
 
-5\. Run the script:
+5. Run the script:
 
 ```bash
 
@@ -194,15 +194,15 @@ python pcap\_to\_csv.py
 
 
 
-\## Notes:
+## Notes:
 
 
 
-\- PyShark prioritizes readability and correctness over raw performance; extremely large PCAP files may take longer to process.
+- PyShark prioritizes readability and correctness over raw performance; extremely large PCAP files may take longer to process.
 
-\- Non-IP or unsupported packets are included in the output with `N/A` values for unavailable fields.
+- Non-IP or unsupported packets are included in the output with `N/A` values for unavailable fields.
 
-\- This project serves as a foundational tool and can be extended to include flow-based features such as packet inter-arrival time or session duration.
+- This project serves as a foundational tool and can be extended to include flow-based features such as packet inter-arrival time or session duration.
 
 
 
@@ -210,7 +210,7 @@ python pcap\_to\_csv.py
 
 
 
-\## Repository Structure:
+## Repository Structure:
 
 
 
@@ -218,13 +218,13 @@ Here is a brief explanation of the repository contents:
 
 
 
-\- \*\*src/\*\*: Contains the Python source code for the PCAP extractor
+- **src/**: Contains the Python source code for the PCAP extractor
 
-\- \*\*README.md\*\*: Contains an overview and usage instructions for the project
+- **README.md**: Contains an overview and usage instructions for the project
 
-\- \*\*LICENSE\*\*: Contains license information for the repository
+- **LICENSE**: Contains license information for the repository
 
-\- \*\*output.csv\*\*: Example output generated by the extractor (optional)
+- **data/**: Contains example output/input
 
 
 
@@ -232,7 +232,8 @@ Here is a brief explanation of the repository contents:
 
 
 
-For more projects related to cybersecurity, network analysis, and machine learning, please visit my \[GitHub Page](https://github.com/LeoMartinezTAMUK).
+For more projects related to cybersecurity, network analysis, and machine learning, please visit my [GitHub Page](https://github.com/LeoMartinezTAMUK).
+
 
 
 
